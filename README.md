@@ -9,7 +9,7 @@ Unity와 C#으로 자료구조·알고리즘·게임 AI를 설명하는 gameblog
 |---|---|---|---|
 | 선형 탐사 해시 테이블의 삭제 표시 | [글 21](https://gameblog1008.tistory.com/21) | `examples/unity-linear-probing-2026-12-05` | `dotnet run --project Smoke/Smoke.csproj -c Release` 또는 `dotnet run --project Tests/Check.csproj -c Release` |
 | 행동 트리의 재시작과 중단 정리 | [글 24](https://gameblog1008.tistory.com/24) | `examples/unity-behavior-tree-2026-12-08` | `dotnet run --project Smoke/Smoke.csproj -c Release` 또는 `dotnet run --project Tests/Check.csproj -c Release` |
-| 다익스트라 경로 탐색용 최소 힙 | [글 26](https://gameblog1008.tistory.com/26) | `examples/unity-min-heap-2026-12-10` | `dotnet run --project Smoke/Smoke.csproj -c Release` 또는 `dotnet run --project Tests/Check.csproj -c Release` |
+| 다익스트라 경로 탐색용 최소 힙 | [글 26](https://gameblog1008.tistory.com/26) | `examples/unity-min-heap-2026-12-10` | `dotnet run --project Smoke/Smoke.csproj -c Release` 또는 `dotnet run --project Tests/Check.csproj -c Release -- plan.json` |
 
 모든 예제는 .NET 8 SDK가 필요합니다. 각 폴더의 `README.md`와 `verification.md`에서 확인 범위와 한계를 확인하세요. `assets/animations/`에는 공개 글의 단계별 GIF를 보관합니다.
 
